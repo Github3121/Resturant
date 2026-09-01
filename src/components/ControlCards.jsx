@@ -23,12 +23,12 @@ const ControlCards = ({ data }) => {
                         </div>
 
                         <h2 className="mt-6 font-serif text-3xl font-black text-[#171717]">
-                            No Orders Yet
+                            No Foods Yet
                         </h2>
 
                         <p className="mx-auto mt-2 max-w-md text-sm leading-6 text-gray-500">
-                            You haven't placed any orders yet.
-                            Explore our delicious menu and order
+                            You haven't placed any foods yet.
+                            Explore our delicious menu and food
                             something you love!
                         </p>
 

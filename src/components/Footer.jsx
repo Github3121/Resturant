@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
     return (
-        <div className='h-50vh flex flex-col justify-center items-center gap-[40px] py-[80px] z-100'>
+        <div className='h-50vh flex flex-col justify-center items-center gap-[40px] py-[80px]'>
             <h1 className='text-[45px] font-bold'>Swing by soon!</h1>
             <div className='text-center flex flex-col justify-center items-center gap-8'>
                 <div>

@@ -6,8 +6,8 @@ const SearchInput = () => {
     const [toggle, setToggle] = useState(false);
     const { setInputValue } = useContext(ContextApi);
     return (
-        <label className={`duration-300 ${toggle ? 'input' : 'bg-white p-3'} rounded-2xl outline-0`}>
-            <svg onClick={() => setToggle(!toggle)} className="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <label className={`duration-300 ${toggle ? 'input' : 'bg-white p-2'} rounded-2xl cursor-pointer outline-0`}>
+            <svg onClick={() => setToggle(!toggle)} className="h-[26px] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                 <g
                     strokeLinejoin="round"
                     strokeLinecap="round"

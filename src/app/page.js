@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
-      <div className="flex flex-col items-center gap-[45px] h-[100vh] ">
+      <div className="flex flex-col items-center gap-[45px] h-[100vh] overflow-hidden ">
         <div className="flex flex-col justify-center items-center mt-[64px]">
           <h1 className="text-[65px] font-bold caprasimo-regular uppercase">The Pooke Club</h1>
           <p className="text-[20px] font-arial uppercase">Delicious food for every mood</p>
@@ -128,7 +128,7 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <div className="fixed flex justify-between gap-[55px] items-center bottom-10 left-1/2 -translate-x-1/2 py-2 px-10 rounded-2xl z-10">
+      <div className="fixed flex justify-between gap-[55px] items-center bottom-10 left-1/2 -translate-x-1/2 py-2 px-10 rounded-2xl">
         <Link href={'/orders'}><button className="btn rounded-full p-[21px] text-[18px] bg-[#0000003f] shadow hover:bg-white hover:text-black duration-300 backdrop-blur-[2px] border border-white text-white">Order List</button></Link>
         <Link href={'/foods'}><button className="btn rounded-full p-[21px] text-[18px] bg-[#0000003f] shadow hover:bg-white hover:text-black duration-300 backdrop-blur-[2px] border border-white text-white">View our Food Items</button></Link>
         <Link href={'/about'}><button className="btn rounded-full p-[21px] text-[18px] bg-[#0000003f] shadow hover:bg-white hover:text-black duration-300 backdrop-blur-[2px] border border-white text-white">About us</button></Link>
