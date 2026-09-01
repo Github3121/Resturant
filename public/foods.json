@@ -1,0 +1,405 @@
+{
+  "restaurant": "Super Restaurant",
+  "menu": [
+    {
+      "id": 1,
+      "name": "Margherita Pizza",
+      "category": "Pizza",
+      "price": 8.99,
+      "description": "Classic pizza with tomato sauce, mozzarella, and fresh basil.",
+      "image": "https://eu.ooni.com/cdn/shop/articles/20220211142754-margherita-9920_e61a1369-f13d-43d7-9845-869d1895b600.jpg?v=1787675920&width=2048"
+    },
+    {
+      "id": 2,
+      "name": "Pepperoni Pizza",
+      "category": "Pizza",
+      "price": 9.99,
+      "description": "Loaded with spicy pepperoni and melted cheese.",
+      "image": "https://eu.ooni.com/cdn/shop/articles/pepperoni-pizza_6ac5fa40-65b7-4e3b-a8b9-7ca5ccc05dfd.jpg?v=1737105987&width=2048"
+    },
+    {
+      "id": 3,
+      "name": "BBQ Chicken Pizza",
+      "category": "Pizza",
+      "price": 10.99,
+      "description": "Grilled chicken, BBQ sauce, onions, and cheese.",
+      "image": "https://assets-jpcust.jwpsrv.com/thumbnails/P6iy4ePz-720.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Cheese Burger",
+      "category": "Burger",
+      "price": 6.99,
+      "description": "Juicy beef patty with cheddar cheese, lettuce, and tomato.",
+      "image": "https://images.themodernproper.com/production/posts/2016/ClassicCheeseBurger_9.jpg?w=600&q=82&auto=format&fit=crop&dm=1749310239&s=11efc970cce5adf5cc671fbf36e482eb"
+    },
+    {
+      "id": 5,
+      "name": "Double Bacon Burger",
+      "category": "Burger",
+      "price": 8.49,
+      "description": "Double patty with crispy bacon and smoky sauce.",
+      "image": "https://groundbeefrecipes.com/wp-content/uploads/double-bacon-cheeseburger-recipe-2.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Veggie Burger",
+      "category": "Burger",
+      "price": 6.49,
+      "description": "Grilled veggie patty with fresh greens and vegan mayo.",
+      "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,c_fill,g_auto,w_728,h_546/tk%2Fphoto%2F2025%2F06-2025%2F2025-06-veggie-burger%2Fveggie-burger-340"
+    },
+    {
+      "id": 7,
+      "name": "Chicken Burger",
+      "category": "Burger",
+      "price": 7.49,
+      "description": "Crispy fried chicken breast with lettuce and mayo.",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/30/2025/04/Crispiest-buttermilk-fried-chicken-burgers-90854e5.jpg?quality=90&webp=true&resize=440,400"
+    },
+    {
+      "id": 8,
+      "name": "Spaghetti Bolognese",
+      "category": "Pasta",
+      "price": 9.49,
+      "description": "Spaghetti with rich meat and tomato sauce.",
+      "image": "https://img.chefkoch-cdn.de/rezepte/393031127655461/bilder/1618353/crop-960x640/spaghetti-bolognese.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Fettuccine Alfredo",
+      "category": "Pasta",
+      "price": 9.99,
+      "description": "Creamy alfredo sauce with parmesan cheese.",
+      "image": "https://cdn.loveandlemons.com/wp-content/uploads/2026/02/fettuccine-alfredo-recipe-580x759.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Penne Arrabbiata",
+      "category": "Pasta",
+      "price": 8.99,
+      "description": "Spicy tomato sauce with garlic and chili flakes.",
+      "image": "https://www.madamecuisine.de/wp-content/uploads/2022/07/penne-arrabbiata03-1-720x480.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Lasagna",
+      "category": "Pasta",
+      "price": 10.49,
+      "description": "Layered pasta with cheese, meat, and marinara sauce.",
+      "image": "https://amandascookin.com/wp-content/uploads/2025/08/Italian-Lasagna-RCSQ-500x500.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Grilled Salmon",
+      "category": "Seafood",
+      "price": 14.99,
+      "description": "Fresh salmon fillet grilled with lemon butter sauce.",
+      "image": "https://www.allrecipes.com/thmb/CfocX_0yH5_hFxtbFkzoWXrlycs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/ALR-12720-grilled-salmon-i-VAT-4x3-888cac0fb8a34f6fbde7bf836850cd1c.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Shrimp Scampi",
+      "category": "Seafood",
+      "price": 13.49,
+      "description": "Shrimp sautéed in garlic butter and white wine.",
+      "image": "https://www.centercutcook.com/wp-content/uploads/2013/04/shrimp-scampi-pasta-8-1200x800.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Fish and Chips",
+      "category": "Seafood",
+      "price": 11.99,
+      "description": "Crispy battered fish served with fries.",
+      "image": "https://image.deutschesee.de/public/thumbnail/67/81/07/1762442770/Rezept-Fish-Chips-Thomas-Grill-2_1280x960.jpg?ts=1770122462"
+    },
+    {
+      "id": 15,
+      "name": "Lobster Tail",
+      "category": "Seafood",
+      "price": 22.99,
+      "description": "Butter-poached lobster tail with herbs.",
+      "image": "https://www.savorytooth.com/wp-content/uploads/2017/06/how-to-cook-lobster-tails-perfectly-each-time-2-300x300.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Caesar Salad",
+      "category": "Salad",
+      "price": 6.99,
+      "description": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+      "image": "https://cdn.loveandlemons.com/wp-content/uploads/2024/12/caesar-salad-recipe-580x783.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Greek Salad",
+      "category": "Salad",
+      "price": 7.49,
+      "description": "Tomatoes, cucumbers, olives, and feta cheese.",
+      "image": "https://www.theendlessmeal.com/wp-content/uploads/2017/08/greek-salad-3-1-730x1095.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Caprese Salad",
+      "category": "Salad",
+      "price": 7.99,
+      "description": "Fresh mozzarella, tomatoes, and basil with balsamic glaze.",
+      "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,c_fit,w_730,h_913/k%2Farchive%2F3b432b41ce04c96a08d77befa42b9881a587a436"
+    },
+    {
+      "id": 19,
+      "name": "Garden Salad",
+      "category": "Salad",
+      "price": 5.99,
+      "description": "Mixed greens with seasonal vegetables and vinaigrette.",
+      "image": "https://munchingwithmariyah.com/wp-content/uploads/2020/08/IMG_4425-scaled-1-600x600.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Chicken Wings",
+      "category": "Appetizer",
+      "price": 7.99,
+      "description": "Spicy buffalo wings served with ranch dip.",
+      "image": "https://www.recipetineats.com/tachyon/2024/11/New-Oreleans-chicken-wings_1.jpg?resize=1200%2C1500&zoom=0.54"
+    },
+    {
+      "id": 21,
+      "name": "Mozzarella Sticks",
+      "category": "Appetizer",
+      "price": 5.99,
+      "description": "Crispy fried mozzarella served with marinara sauce.",
+      "image": "https://easyweeknightrecipes.com/wp-content/uploads/2024/04/Mozzarella-Sticks_0013.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Nachos Supreme",
+      "category": "Appetizer",
+      "price": 8.49,
+      "description": "Loaded nachos with cheese, jalapenos, and salsa.",
+      "image": "https://img.chefkoch-cdn.de/rezepte/3079491460626302/bilder/899735/crop-640x427/nachos-supreme.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Onion Rings",
+      "category": "Appetizer",
+      "price": 4.99,
+      "description": "Crispy golden fried onion rings.",
+      "image": "https://kitchenfunwithmy3sons.com/wp-content/uploads/2025/08/Onion-Rings-10.jpg"
+    },
+    {
+      "id": 24,
+      "name": "Spring Rolls",
+      "category": "Appetizer",
+      "price": 5.49,
+      "description": "Crispy vegetable spring rolls with sweet chili sauce.",
+      "image": "https://www.allrecipes.com/thmb/Goyu84OMkzIywh-kLPbHZKiBfXw=/0x512/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/24239-vietnamese-fresh-spring-rolls-VAT-003-4x3-02closeup-aa51c09981414dab9b14007c78a9bbab.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Garlic Bread",
+      "category": "Appetizer",
+      "price": 3.99,
+      "description": "Toasted bread with garlic butter and herbs.",
+      "image": "https://static01.nyt.com/images/2018/12/11/dining/as-garlic-bread/as-garlic-bread-master768.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Tom Yum Soup",
+      "category": "Soup",
+      "price": 6.49,
+      "description": "Spicy and sour Thai soup with shrimp.",
+      "image": "https://thai-foodie.com/wp-content/uploads/2025/02/chicken-tom-yum-soup-bowl.jpg"
+    },
+    {
+      "id": 27,
+      "name": "Chicken Noodle Soup",
+      "category": "Soup",
+      "price": 5.49,
+      "description": "Comforting soup with chicken and noodles.",
+      "image": "https://assets.bonappetit.com/photos/5e0f9ecd563dfe00085b132f/1:1/w_2560%2Cc_limit/Basically-Chicken-Noodle-Soup-02.jpg"
+    },
+    {
+      "id": 28,
+      "name": "Tomato Basil Soup",
+      "category": "Soup",
+      "price": 4.99,
+      "description": "Creamy tomato soup with fresh basil.",
+      "image": "https://www.cubesnjuliennes.com/wp-content/uploads/2022/09/Tomato-Basil-Soup-Recipe.jpg"
+    },
+    {
+      "id": 29,
+      "name": "Beef Steak",
+      "category": "Main Course",
+      "price": 18.99,
+      "description": "Grilled ribeye steak with mashed potatoes.",
+      "image": "https://cdn.prod.website-files.com/689ee9a10ff9618ade3a3139/6937d423b8e7b3a5cb3d7914_Pan-Seared%20Beef%20Steak%20on%20Spelt%20Toast%20with%20Balsamic%20Glaze.webp"
+    },
+    {
+      "id": 30,
+      "name": "Grilled Chicken Breast",
+      "category": "Main Course",
+      "price": 12.99,
+      "description": "Juicy grilled chicken with herbs and vegetables.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/grilled-chicken-breast-index-6626cdb057b5b.jpg?crop=0.503xw:1.00xh;0.249xw,0&resize=1200:*"
+    },
+    {
+      "id": 31,
+      "name": "Roast Lamb",
+      "category": "Main Course",
+      "price": 19.99,
+      "description": "Slow-roasted lamb with rosemary and gravy.",
+      "image": "https://www.recipetineats.com/tachyon/2016/10/Roast-lamb-leg_2.jpg"
+    },
+    {
+      "id": 32,
+      "name": "BBQ Ribs",
+      "category": "Main Course",
+      "price": 16.99,
+      "description": "Tender ribs glazed with smoky BBQ sauce.",
+      "image": "https://www.allrecipes.com/thmb/gVocwHi0RMwyjfJ1g6q8VHacxJU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/22469-Barbecue-Ribs-ddmfs-4x3-208-0221b0213517493494a29c1c76a8d1cc.jpg"
+    },
+    {
+      "id": 33,
+      "name": "Chicken Biryani",
+      "category": "Main Course",
+      "price": 11.49,
+      "description": "Fragrant spiced rice with tender chicken pieces.",
+      "image": "https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Chicken-Biryani-Recipe.jpg"
+    },
+    {
+      "id": 34,
+      "name": "Butter Chicken",
+      "category": "Main Course",
+      "price": 12.49,
+      "description": "Creamy tomato-based curry with tender chicken.",
+      "image": "https://static.toiimg.com/thumb/53205522.cms?imgsize=302803&width=800&height=800"
+    },
+    {
+      "id": 35,
+      "name": "Beef Tacos",
+      "category": "Main Course",
+      "price": 8.99,
+      "description": "Soft tacos filled with seasoned beef and salsa.",
+      "image": "https://www.cookingclassy.com/wp-content/uploads/2018/01/shredded-beef-tacos-3.jpg"
+    },
+    {
+      "id": 36,
+      "name": "Sushi Platter",
+      "category": "Main Course",
+      "price": 15.99,
+      "description": "Assorted fresh sushi rolls with soy sauce.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRs6YLVMGVymHOUIDOn2kSRALbdnTl8DUCSm9lpB6deHqqDTtPKDpfcDI&s=10"
+    },
+    {
+      "id": 37,
+      "name": "Pad Thai",
+      "category": "Main Course",
+      "price": 10.99,
+      "description": "Stir-fried noodles with shrimp, egg, and peanuts.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "id": 38,
+      "name": "Fried Rice",
+      "category": "Main Course",
+      "price": 8.49,
+      "description": "Wok-fried rice with vegetables and egg.",
+      "image": "https://www.cubesnjuliennes.com/wp-content/uploads/2024/02/Best-Shrimp-Fried-Rice-Recipe.jpg"
+    },
+    {
+      "id": 39,
+      "name": "Club Sandwich",
+      "category": "Sandwich",
+      "price": 7.99,
+      "description": "Triple-layer sandwich with chicken, bacon, and egg.",
+      "image": "https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/club_sandwich_16496_16x9.jpg"
+    },
+    {
+      "id": 40,
+      "name": "Grilled Cheese Sandwich",
+      "category": "Sandwich",
+      "price": 5.49,
+      "description": "Toasted sandwich with melted cheese.",
+      "image": "https://californiaavocado.com/wp-content/uploads/2023/04/AvoBaconGrilledCheese_0011-scaled-e1682914545487.jpg"
+    },
+    {
+      "id": 41,
+      "name": "Pancakes",
+      "category": "Breakfast",
+      "price": 6.99,
+      "description": "Fluffy pancakes served with maple syrup.",
+      "image": "https://cdn.loveandlemons.com/wp-content/uploads/2025/01/pancake-recipe.jpg"
+    },
+    {
+      "id": 42,
+      "name": "Omelette",
+      "category": "Breakfast",
+      "price": 5.99,
+      "description": "Fluffy omelette with cheese and vegetables.",
+      "image": "https://www.healthyfood.com/wp-content/uploads/2018/02/Basic-omelette-1024x656.jpg"
+    },
+    {
+      "id": 43,
+      "name": "French Toast",
+      "category": "Breakfast",
+      "price": 6.49,
+      "description": "Golden French toast topped with berries and syrup.",
+      "image": "https://www.allrecipes.com/thmb/GHsW45mTpy_2EFSjCNEPdeo7Tek=/0x512/filters:no_upscale():max_bytes(150000):strip_icc()/ALR-recipe-16895-fluffy-french-toast-hero-01-ddmfs-4x3-7fd61e054f2c4f0f868b7ab0dd8767ae.jpg"
+    },
+    {
+      "id": 44,
+      "name": "Waffles",
+      "category": "Breakfast",
+      "price": 7.49,
+      "description": "Crispy waffles with whipped cream and berries.",
+      "image": "https://tastesbetterfromscratch.com/wp-content/uploads/2023/03/Belgian-Waffles26-Thumbnail-1-scaled.jpg"
+    },
+    {
+      "id": 45,
+      "name": "Chocolate Cake",
+      "category": "Dessert",
+      "price": 5.99,
+      "description": "Rich and moist chocolate layer cake.",
+      "image": "https://www.piesandtacos.com/wp-content/uploads/2024/04/chocolate-birthday-cake-scaled.jpg"
+    },
+    {
+      "id": 46,
+      "name": "Cheesecake",
+      "category": "Dessert",
+      "price": 6.49,
+      "description": "Creamy New York style cheesecake.",
+      "image": "https://sallysbakingaddiction.com/wp-content/uploads/2022/10/classic-cheesecake-recipe.jpg"
+    },
+    {
+      "id": 47,
+      "name": "Ice Cream Sundae",
+      "category": "Dessert",
+      "price": 4.99,
+      "description": "Vanilla ice cream topped with chocolate sauce and nuts.",
+      "image": "https://www.keep-calm-and-eat-ice-cream.com/wp-content/uploads/2022/08/Ice-cream-sundae-hero-11.jpg"
+    },
+    {
+      "id": 48,
+      "name": "Tiramisu",
+      "category": "Dessert",
+      "price": 6.99,
+      "description": "Classic Italian dessert with coffee and mascarpone.",
+      "image": "https://amandascookin.com/wp-content/uploads/2025/10/Tiramisu-Icebox-Cake-RCSQ.jpg"
+    },
+    {
+      "id": 49,
+      "name": "Fresh Orange Juice",
+      "category": "Beverage",
+      "price": 3.49,
+      "description": "Freshly squeezed orange juice.",
+      "image": "https://www.knowyourproduce.com/wp-content/uploads/2014/04/fresh-squeezed-orange-juice-6.jpg"
+    },
+    {
+      "id": 50,
+      "name": "Iced Coffee",
+      "category": "Beverage",
+      "price": 3.99,
+      "description": "Chilled coffee served with milk and ice.",
+      "image": "https://frostingandfettuccine.com/wp-content/uploads/2022/12/Caramel-Iced-Coffee-6.jpg"
+    }
+  ]
+}
